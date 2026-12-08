@@ -8,7 +8,7 @@
 <h3 align="left">About me</h3>
 
 - <div>
-  💻 Currently working as a Frontend Engineer at <a href="https://revolut.com" target="_blank">Revolut</a>, ex. Wildberries, Yandex Cloud
+  💻 Currently working as a Software Engineer at <a href="https://revolut.com" target="_blank">Revolut</a>, ex. Wildberries, Yandex Cloud
 </div>
 
 - <div>
